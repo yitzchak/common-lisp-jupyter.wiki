@@ -21,7 +21,7 @@ ros install yitzchak/common-lisp-jupyter
 ```
 
 Close the shell and add the appropriate path to `Path` so that `cl-jupyter` can find `libzmq.dll`. It will be a folder inside the `.roswell` directory that looks like the following.
-- `%USERPROFILE%\roswell\impls\x86-64\windows\msys2\20180531\mingw64\bin`
+- `%USERPROFILE%\.roswell\impls\x86-64\windows\msys2\20180531\mingw64\bin`
 
 Close any open command shells and then open a new command shell and execute the following to test the install.
 ```
