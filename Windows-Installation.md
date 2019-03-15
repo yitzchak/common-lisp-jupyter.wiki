@@ -16,7 +16,7 @@ ros shell
 
 Once the shell opens execute the following.
 ```
-pacman -Syu mingw64/mingw-w64-x86_64-gcc mingw64/mingw-w64-x86_64-zeromq
+pacman -Syu mingw64/mingw-w64-x86_64-gcc mingw64/mingw-w64-x86_64-zeromq mingw32/mingw-w64-i686-zeromq
 ros install yitzchak/common-lisp-jupyter
 ```
 
