@@ -7,7 +7,7 @@ The status of common-lisp-jupyter on various Lisp implementations is listed in t
 | [CCL][]        | &check; | &check; |         |                                                       |
 | [CLASP][]      |         |         |         |                                                       |
 | [CLISP][]      |         |         |         |                                                       |
-| [CMUCL][]      |         |         |         |                                                       |
+| [CMUCL][]      | &check; | &cross; |         | MacOS requires 32bit ZeroMQ which is not in homebrew  |
 | [ECL][]        | &check; |         |         |                                                       |
 | [LispWorks][]  |         |         |         |                                                       |
 | [MKCL][]       |         |         |         |                                                       |
