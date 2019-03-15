@@ -4,7 +4,7 @@ The status of common-lisp-jupyter on various Lisp implementations is listed in t
 |----------------|:-------:|:-------:|:-------:|-------------------------------------------------------|
 | [ABCL][]       | &cross; | &cross; | &cross; | Loads but cl-containers use prevented by [ABCL bug][] |
 | [ACL][]        |         |         |         |                                                       |
-| [CCL][]        | &check; | &check; |         |                                                       |
+| [CCL][]        | &check; | &check; | &check; |                                                       |
 | [CLASP][]      |         |         |         |                                                       |
 | [CLISP][]      |         |         |         |                                                       |
 | [CMUCL][]      | &check; | &cross; |         | MacOS requires 32bit ZeroMQ which is not in homebrew  |
