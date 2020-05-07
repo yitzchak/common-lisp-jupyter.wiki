@@ -15,7 +15,7 @@ The status of common-lisp-jupyter on various Lisp implementations is listed in t
 
 ## CLASP notes
 
-In order to allow usage of the iterate package the following lines need to be put into `.clasprc`
+CLASP support in bordeaux-threads is not currently in Quicklisp. Therefore a copy of [bordeaux-threads][] should be put into Quicklisp's `local-projects`. Also, in order to allow usage of the iterate package the following lines need to be put into `.clasprc`
 
 ```common-lisp
 (setq eclector.readtable:*readtable* cl:*readtable*)
