@@ -6,16 +6,27 @@ The status of common-lisp-jupyter on various Lisp implementations is listed in t
 | [ACL][]        |         |         |         |                                                       |
 | [CCL][]        | &check; | &check; | &check; |                                                       |
 | [CLASP][]      | &check; |         |         |                                                       |
-| [CLISP][]      | &cross; |         | &cross; | Threading support broken ([clisp issue][])            |
+| [CLISP][]      | &check; |         |         | See CLISP notes                                       |
 | [CMUCL][]      | &check; | &cross; |         | MacOS requires 32bit ZeroMQ which is not in homebrew  |
 | [ECL][]        | &check; |         |         |                                                       |
 | [LispWorks][]  |         |         |         |                                                       |
 | [MKCL][]       |         |         |         |                                                       |
 | [SBCL][]       | &check; | &check; | &check; |                                                       |
 
+## CLISP Notes
+
+CLISP support requires a recent version from [CLISP repo][] compiled with thread support. On Arch Linux
+the following package [CLISP aur][] will work. The binary path to the clip executable also needs to 
+specified during installation:
+
+```common-lisp
+(ql:quickload :common-lisp-jupyter)
+(cl-jupyter:install :bin-path "/usr/bin/clisp" :use-implementation t)
+```
 
 [bordeaux-threads]: https://github.com/sionescu/bordeaux-threads
-[clisp issue]: https://gitlab.com/gnu-clisp/clisp/-/issues/1
+[CLISP repo]: https://gitlab.com/gnu-clisp/clisp
+[CLISP aur]: https://aur.archlinux.org/packages/clisp-git/
 [ABCL]:  https://abcl.org/
 [ABCL bug]: https://github.com/gwkkwg/cl-containers/issues/5
 [ACL]: https://franz.com/products/allegro-common-lisp/
