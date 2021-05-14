@@ -1,3 +1,18 @@
+# Installation with miniconda
+
+Firt download and install [miniconda](https://docs.conda.io/en/latest/miniconda.html). Unless you have reason to do otherwise
+check the option to add miniconda to the `PATH` environment variable. Next, execute the following in a command shell.
+```
+conda install -c conda-forge jupyterlab jupyter_console
+conda install -c msys2 m2w64-gcc m2w64-zeromq
+```
+
+Ensure that you have a functioning Lisp implementation with Quicklisp installed. Execute the equivalent with
+your Lisp implementation.
+```
+sbcl --non-interactive --eval "(ql:quickload :common-lisp-jupyter)" --eval "(clj:install)"
+```
+
 # Installation using Roswell Shell
 
 First install [Python](https://www.python.org/downloads/windows/). After Python has been installed ensure that the path the appropriate paths to find `python` and `pip` are in the system environment variable `Path`. If you installed Python as a single user installation the paths are probably like the following.
