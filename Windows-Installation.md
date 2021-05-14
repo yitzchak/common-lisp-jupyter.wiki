@@ -1,6 +1,6 @@
 # Installation with miniconda
 
-Firt download and install [miniconda](https://docs.conda.io/en/latest/miniconda.html). Unless you have reason to do otherwise
+First download and install [miniconda](https://docs.conda.io/en/latest/miniconda.html). Unless you have reason to do otherwise
 check the option to add miniconda to the `PATH` environment variable. Next, execute the following in a command shell.
 ```
 conda install -c conda-forge jupyterlab jupyter_console
