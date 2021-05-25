@@ -3,8 +3,7 @@
 First download and install [miniconda](https://docs.conda.io/en/latest/miniconda.html). Unless you have reason to do otherwise
 check the option to add miniconda to the `PATH` environment variable. Next, execute the following in a command shell.
 ```
-conda install -c conda-forge jupyterlab jupyter_console
-conda install -c msys2 m2w64-gcc m2w64-zeromq
+conda install -c conda-forge jupyterlab jupyter_console m2w64-gcc m2w64-zeromq
 ```
 
 Ensure that you have a functioning Lisp implementation with Quicklisp installed. Execute the equivalent with
