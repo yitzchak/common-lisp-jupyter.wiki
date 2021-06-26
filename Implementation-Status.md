@@ -24,6 +24,14 @@ specified during installation:
 (cl-jupyter:install :bin-path "/usr/bin/clisp" :use-implementation t)
 ```
 
+## CMUCL Notes
+
+Some recent versions of CMUCL appear to be broken because of an inability to load ironclad.
+
+## ABCL Notes
+
+Widgets do not currently work in ABCL due to MOP issues.
+
 [bordeaux-threads]: https://github.com/sionescu/bordeaux-threads
 [CLISP repo]: https://gitlab.com/gnu-clisp/clisp
 [CLISP aur]: https://aur.archlinux.org/packages/clisp-git/
